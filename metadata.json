@@ -1,0 +1,6 @@
+{
+  "name": "Battle Arena",
+  "description": "Free Fire esports tournament app with live and upcoming matches, room details, wallet management, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
